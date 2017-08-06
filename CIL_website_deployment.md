@@ -1,3 +1,5 @@
+## Deployment
+
 cd $YOUR_GIT_FOLDER
 
 git clone https://github.com/slash-segmentation/CIL_PHP_Website.git
@@ -22,3 +24,6 @@ Set $config['video_folder'] = '/var/www/html/videos';
 
 
 Restart apache http server
+
+
+***
