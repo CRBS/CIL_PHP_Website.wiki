@@ -28,7 +28,7 @@ Restart apache http server
 
 ***
 
-## Apacheconfiguration
+## Apache configuration
 
 If your machine is not a puppetized machine like flagella, you need to put a directory block in your httpd.conf:
 ```
