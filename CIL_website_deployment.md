@@ -27,3 +27,60 @@ Restart apache http server
 
 
 ***
+
+##Apacheconfiguration
+
+If your machine is not a puppetized machine like flagella, you need to put a directory block in your httpd.conf:
+```
+<Directory "C:\Users\Willy\Documents\apache\Apache24\CIL_PHP_Website\CIL_PHP_Website\CIL">
+    DirectoryIndex index.html
+    #
+    # Possible values for the Options directive are "None", "All",
+    # or any combination of:
+    #   Indexes Includes FollowSymLinks SymLinksifOwnerMatch ExecCGI MultiViews
+    #
+    # Note that "MultiViews" must be named *explicitly* --- "Options All"
+    # doesn't give it to you.
+    #
+    # The Options directive is both complicated and important.  Please see
+    # http://httpd.apache.org/docs/2.4/mod/core.html#options
+    # for more information.
+    #
+    Options Indexes FollowSymLinks
+
+    #
+    # AllowOverride controls what directives may be placed in .htaccess files.
+    # It can be "All", "None", or any combination of the keywords:
+    #   AllowOverride FileInfo AuthConfig Limit
+    #
+    AllowOverride None
+    #AllowOverride All
+
+    #
+    # Controls who can get stuff from this server.
+    #
+    Require all granted
+    
+    RedirectMatch ^/$ /home
+    #
+    # Willy: Rewrite for escaping index.php
+    #
+      RewriteEngine On
+      RewriteBase /
+      
+      # Protect application and system files from being viewed when the index.php is missing
+      RewriteCond $1 ^(application|system|private|logs)
+      
+      # Rewrite to index.php/access_denied/URL
+      RewriteRule ^(.*)$ index.php/access_denied/$1 [PT,L]
+      
+      # Allow these directories and files to be displayed directly:
+      RewriteCond $1 ^(index\.php|index\.html|robots\.txt|favicon\.ico|public|assets|css|js|resources|Knowledge_Space_files|img|static|pic|pix|swf|assets|videos|template|old_cil|fonts|display_images)
+      
+      # No rewriting
+      RewriteRule ^(.*)$ - [PT,L]
+      
+      # Rewrite to index.php/URL
+      RewriteRule ^(.*)$ index.php/$1 [PT,L]
+</Directory>
+```
