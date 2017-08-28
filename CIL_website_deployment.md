@@ -14,8 +14,7 @@ mv $YOUR_GIT_FOLDER/CIL_PHP_Website/CIL/* ./html
 
 Edit  /var/www/html/application/config/config.php
 
-//////////////////////////////////////////////////////
-
+```
 Set $config['base_url'] = 'http://YOUR_HOST_NAME';
 
 Set $config['video_folder'] = '/var/www/html/videos';
@@ -25,8 +24,7 @@ Set $config['homepage_settings'] = "https://cilia.crbs.ucsd.edu/CIL_RS/index.php
 Set $config['apiDocPrefix'] = "https://cilia.crbs.ucsd.edu/CIL_RS/index.php/rest/documents/";
 
 Set $config['advanced_search'] = "https://cilia.crbs.ucsd.edu/CIL_RS/index.php/rest/advanced_document_search";
-
-///////////////////////////////////////////////////////
+```
 
 
 Restart apache http server
