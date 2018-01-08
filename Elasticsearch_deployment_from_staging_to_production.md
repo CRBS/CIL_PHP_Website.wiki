@@ -35,5 +35,6 @@ mv /var/elasticsearch_backup/stretch_backup/cil_backup-10-27-2017/* /var/elastic
 ```
 
 5. Basic verification
-Go to http://cil-es.crbs.ucsd.edu:9200/ccdbv8/data/CCDB_48720
-or http://cil-es.crbs.ucsd.edu:9200/ccdbv8/data/CIL_2
+http://cil-es.crbs.ucsd.edu:9200/ccdbv8/data/CCDB_48720
+
+http://cil-es.crbs.ucsd.edu:9200/ccdbv8/data/CIL_2
