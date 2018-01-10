@@ -1,18 +1,18 @@
 ## Deployment
 
-cd $YOUR_GIT_FOLDER
+1. cd $YOUR_GIT_FOLDER
 
-git clone https://github.com/slash-segmentation/CIL_PHP_Website.git
+2. git clone https://github.com/slash-segmentation/CIL_PHP_Website.git
 
-cd /var/www
+3. cd /var/www
 
-rm -rf html
+4. rm -rf html
 
-mkdir html
+5. mkdir html
 
-mv $YOUR_GIT_FOLDER/CIL_PHP_Website/CIL/* ./html
+6. mv $YOUR_GIT_FOLDER/CIL_PHP_Website/CIL/* ./html
 
-Edit  /var/www/html/application/config/config.php
+7. Edit  /var/www/html/application/config/config.php
 
 ```
 Set $config['base_url'] = 'http://YOUR_HOST_NAME';
@@ -23,7 +23,7 @@ $config['elasticsearchHost'] = "http://YOUR_ELASTICSEARCH_HOST:9200";
 ```
 
 
-Restart apache http server
+8. Restart apache http server
 
 
 ***
