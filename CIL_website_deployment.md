@@ -17,13 +17,9 @@ Edit  /var/www/html/application/config/config.php
 ```
 Set $config['base_url'] = 'http://YOUR_HOST_NAME';
 
-Set $config['video_folder'] = '/var/www/html/videos';
+$service_api_host = "https://YOUR_API_HOST";
 
-Set $config['homepage_settings'] = "https://cilia.crbs.ucsd.edu/CIL_RS/index.php/rest/website_settings/homepage";
-
-Set $config['apiDocPrefix'] = "https://cilia.crbs.ucsd.edu/CIL_RS/index.php/rest/documents/";
-
-Set $config['advanced_search'] = "https://cilia.crbs.ucsd.edu/CIL_RS/index.php/rest/advanced_document_search";
+$config['elasticsearchHost'] = "http://YOUR_ELASTICSEARCH_HOST:9200";
 ```
 
 
