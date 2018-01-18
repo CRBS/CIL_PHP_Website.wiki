@@ -8,7 +8,7 @@
 curl -XPUT http://stretch.crbs.ucsd.edu:9200/_snapshot/cil_backup-10-27-2017/snapshot_4?wait_for_completion=true
 
 ```
-#####View all snapshots
+##### View all snapshots
 ```
 http://stretch.crbs.ucsd.edu:9200/_snapshot/cil_backup-10-27-2017/_all
 ```
