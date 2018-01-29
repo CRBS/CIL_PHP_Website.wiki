@@ -37,8 +37,31 @@ cd /var/elasticsearch_backup/stretch_backup
 tar xvf cil_backup-10-27-2017.tar
 mv /var/elasticsearch_backup/stretch_backup/cil_backup-10-27-2017/* /var/elasticsearch_backup/cil_backup-10-27-2017
 ```
+5. close all indexes
+```
+curl -XPOST http://cil-es.crbs.ucsd.edu:9200/category/_close
+curl -XPOST http://cil-es.crbs.ucsd.edu:9200/ccdbv8/_close
+curl -XPOST http://cil-es.crbs.ucsd.edu:9200/ontology_expansion/_close
+curl -XPOST http://cil-es.crbs.ucsd.edu:9200/ontology/_close
+curl -XPOST http://cil-es.crbs.ucsd.edu:9200/ontology2/_close
+```
 
-5. Basic verification
+6. Restore the snapshot
+```
+curl -XPOST http://cil-es.crbs.ucsd.edu:9200/_snapshot/cil_backup-10-27-2017/snapshot_7/_restore?wait_for_completion=true
+
+```
+
+7. Open all indexes
+```
+curl -XPOST http://cil-es.crbs.ucsd.edu:9200/category/_open
+curl -XPOST http://cil-es.crbs.ucsd.edu:9200/ccdbv8/_open
+curl -XPOST http://cil-es.crbs.ucsd.edu:9200/ontology_expansion/_open
+curl -XPOST http://cil-es.crbs.ucsd.edu:9200/ontology/_open
+curl -XPOST http://cil-es.crbs.ucsd.edu:9200/ontology2/_open
+```
+
+8. Basic verification
 
 http://cil-es.crbs.ucsd.edu:9200/ccdbv8/data/CCDB_48720
 
