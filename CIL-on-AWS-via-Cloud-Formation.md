@@ -3,7 +3,7 @@ Under **aws/** directory is a json file containing a cloud formation to spin up 
 
 The AMI images used are the Centos 7 images: https://aws.amazon.com/marketplace/pp/B00O7WM7QW which has an owner id of **679593333241** and at the time of this writing the image name is:
 
-CentOS Linux 7 x86_64 HVM EBS 1801_01-b7ee8a69-ee97-4a49-9e68-afaee216db2e-ami-0a537770.4
+CentOS Linux 7 x86_64 HVM EBS 1708_11.01-b7ee8a69-ee97-4a49-9e68-afaee216db2e-ami-95096eef.4
 
 ```Bash
 #! /usr/bin/env python
@@ -43,5 +43,5 @@ for region in response['Regions']:
 
 
 ```Bash
-./get_ami_mapping.py 679593333241 "CentOS Linux 7 x86_64 HVM EBS 1801_01-b7ee8a69-ee97-4a49-9e68-afaee216db2e-ami-0a537770.4"
+./get_ami_mapping.py 679593333241 "CentOS Linux 7 x86_64 HVM EBS 1708_11.01-b7ee8a69-ee97-4a49-9e68-afaee216db2e-ami-95096eef.4"
 ```
