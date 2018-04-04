@@ -12,6 +12,26 @@
 
 6. mv $YOUR_GIT_FOLDER/CIL_PHP_Website/CIL/* ./html
 
+7. Create an external configuration file, cil_config.json
+```
+{
+  "cil_auth":"username:password",
+  "base_url_dev":"http://localhost",
+  "base_url_stage":"http://stage_host_name",
+  "base_url_prod":"http://prod_host_name",
+  "service_api_host_dev":"http://localhost:8080",
+  "service_api_host_stage":"https://stage_api_host_name",
+  "service_api_host_prod":"https://prod_api_host_name",
+  "cil_data_host":"https://data_host_name",
+  "elasticsearchHost_dev":"http://dev_es_host:9200",
+  "elasticsearchHost_stage":"http://stage_es_host:9200",
+  "elasticsearchHost_prod":"http://prod_es_host:9200"
+}
+
+
+```
+
+
 7. Edit  /var/www/html/application/config/config.php
 
 ```
