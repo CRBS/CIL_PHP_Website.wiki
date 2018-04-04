@@ -32,14 +32,37 @@
 ```
 
 
-7. Edit  /var/www/html/application/config/config.php
-
+8. Edit  /var/www/html/application/config/config.php
 ```
-Set $config['base_url'] = 'http://YOUR_HOST_NAME';
+$cil_config_file = "C:/data/cil_config.json";
 
-$service_api_host = "https://YOUR_API_HOST";
+/****************************Base URL************************************************/
 
-$config['elasticsearchHost'] = "http://YOUR_ELASTICSEARCH_HOST:9200";
+$config['base_url'] = $cil_config_json->base_url_dev; //Development
+
+//$config['base_url'] = $cil_config_json->base_url_stage; //Staging
+
+//$config['base_url'] = $cil_config_json->base_url_prod; //Production
+
+/**************************************************************************************/
+
+/****************************Service API************************************************/
+
+//$service_api_host = $cil_config_json->service_api_host_dev; //Development
+
+$service_api_host = $cil_config_json->service_api_host_stage; //Staging
+
+//$service_api_host = $cil_config_json->service_api_host_prod; //Production
+
+ /****************************************************************************************/
+
+ /****************************Elasticsearch server************************************************/
+
+$config['elasticsearchHost'] = $cil_config_json->elasticsearchHost_stage; //Staging
+
+//$config['elasticsearchHost'] = $cil_config_json->elasticsearchHost_prod; //Production
+
+  /*************************************************************************************************
 ```
 
 
