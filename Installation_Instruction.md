@@ -1,5 +1,5 @@
 ## Prerequisites
-Please read the [REST API installation instructions](https://github.com/slash-segmentation/CIL_RS) first.
+Please read the [REST API installation instructions](https://github.com/slash-segmentation/CIL_RS/wiki/Installation) first.
 
 ## CIL website installation
 
