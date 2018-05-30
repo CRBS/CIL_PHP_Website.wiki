@@ -73,7 +73,7 @@ $config['elasticsearchHost'] = $cil_config_json->elasticsearchHost_stage; //Stag
 
 ## Apache configuration
 
-If your machine is not a puppetized machine like flagella, you need to put a directory block in your httpd.conf:
+Put a directory block in your httpd.conf:
 ```
 <Directory "C:\Users\Willy\Documents\apache\Apache24\CIL_PHP_Website\CIL_PHP_Website\CIL">
     DirectoryIndex index.html
