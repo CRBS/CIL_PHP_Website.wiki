@@ -130,3 +130,6 @@ Put a directory block in your httpd.conf:
 
 ## Restart the Apache HTTP server
 service httpd restart
+
+## Testing 
+Go to http://localhost or http://YOUR_HOST_NAME
