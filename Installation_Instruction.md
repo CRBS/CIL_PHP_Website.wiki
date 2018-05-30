@@ -1,4 +1,7 @@
-## Deployment
+## Prerequisites
+Please read the [REST API installation instructions](https://github.com/slash-segmentation/CIL_RS) first.
+
+## CIL website installation
 
 1. cd $YOUR_GIT_FOLDER
 
