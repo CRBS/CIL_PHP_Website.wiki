@@ -71,6 +71,7 @@ $config['elasticsearchHost'] = $cil_config_json->elasticsearchHost_stage; //Stag
 ***
 
 ## Apache configuration
+* Enable the mod_rewrite module 
 
 Put a directory block in your httpd.conf:
 ```
