@@ -68,10 +68,6 @@ $config['elasticsearchHost'] = $cil_config_json->elasticsearchHost_stage; //Stag
   /*************************************************************************************************
 ```
 
-
-8. Restart apache http server
-
-
 ***
 
 ## Apache configuration
@@ -130,3 +126,6 @@ Put a directory block in your httpd.conf:
       RewriteRule ^(.*)$ index.php/$1 [PT,L]
 </Directory>
 ```
+
+## Restart the Apache HTTP server
+service httpd restart
