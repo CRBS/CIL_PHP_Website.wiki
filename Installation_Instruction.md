@@ -71,7 +71,7 @@ $config['elasticsearchHost'] = $cil_config_json->elasticsearchHost_stage; //Stag
 ***
 
 ## Apache configuration
-* Enable the mod_rewrite module 
+* Enable the mod_rewrite module (On Centos 7 it should be on by default, but here is an article on how to check: https://www.digitalocean.com/community/tutorials/how-to-set-up-mod_rewrite-for-apache-on-centos-7)
 
 Put a directory block in your httpd.conf:
 ```
